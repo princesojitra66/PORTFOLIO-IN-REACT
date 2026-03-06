@@ -1,0 +1,118 @@
+/* ---------- BODY ---------- */
+
+body{
+  background:#111;
+  margin:0;
+}
+
+/* ---------- HOME SECTION ---------- */
+
+.home-section{
+  height:100vh;
+  position:relative;
+  z-index:2;
+}
+
+/* ---------- RED DIAGONAL BACKGROUND ---------- */
+
+.red-bg{
+  background:rgb(247,43,28);
+  position:fixed;
+  height:200%;
+  width:100%;
+  transform:rotate(-15deg);
+  left:-83%;
+  top:-50%;
+  z-index:-1;   /* IMPORTANT FIX */
+}
+
+/* ---------- NAME ---------- */
+
+.name{
+  font-size:51px;
+  color:rgb(247,43,28);
+}
+
+/* ---------- TITLE ---------- */
+
+.title{
+  font-size:51px;
+  color:white;
+  padding-left:20px;
+}
+
+/* ---------- BUTTON ---------- */
+
+.btn-about{
+  border:1px solid rgb(247,43,28);
+  color:white;
+  padding:10px 20px;
+  border-radius:30px;
+  background:transparent;
+}
+
+.btn-about i{
+  background:rgb(247,43,28);
+  padding:10px;
+  border-radius:50%;
+  margin-left:10px;
+}
+
+/* ---------- SIDEBAR ---------- */
+
+.sidebar{
+  position:fixed;
+  right:0;
+  top:50%;
+  transform:translateY(-50%);
+  z-index:10;
+}
+
+.sidebar ul{
+  list-style:none;
+  padding-right:20px;
+}
+
+.sidebar li{
+  margin:15px 0;
+  position:relative;
+}
+
+/* ---------- ICON ---------- */
+
+.sidebar i{
+  color:white;
+  background:#212529;
+  padding:15px;
+  border-radius:50%;
+  transition:0.3s;
+}
+
+.img:hover i{
+  background:rgb(247,43,28);
+}
+
+/* ---------- HOVER TEXT ---------- */
+
+.hover{
+  position:absolute;
+  right:60px;
+  top:50%;
+  transform:translateY(-50%) translateX(20px);
+  background:rgb(247,43,28);
+  color:white;
+  padding:8px 20px;
+  border-radius:20px;
+  opacity:0;
+  visibility:hidden;
+  transition:0.3s;
+  white-space:nowrap;
+}
+
+/* ---------- SHOW ON HOVER ---------- */
+
+.img:hover .hover{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(-50%) translateX(0);
+}

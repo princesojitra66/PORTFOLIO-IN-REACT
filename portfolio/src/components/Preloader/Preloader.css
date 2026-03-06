@@ -1,0 +1,44 @@
+#preloader {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  z-index: 999999;
+  display: flex;
+}
+
+#preloader:before,
+#preloader:after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background: black;
+}
+
+#preloader:after {
+  right: 0;
+}
+
+.loader_line {
+  margin: auto;
+  width: 2px;
+  height: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.loader_line:before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background: white;
+  animation: lineheight 1s forwards;
+}
+
+@keyframes lineheight {
+  from { height: 0 }
+  to { height: 100% }
+}
